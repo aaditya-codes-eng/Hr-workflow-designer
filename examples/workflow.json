@@ -1,0 +1,91 @@
+{
+  "nodes": [
+    {
+      "id": "node_1",
+      "type": "start",
+      "data": {
+        "title": "Employee Onboarding",
+        "meta": [],
+        "label": "Start Node"
+      }
+    },
+    {
+      "id": "node_2",
+      "type": "task",
+      "data": {
+        "title": "Documents Task",
+        "description": "HR Manager",
+        "assignee": "john@company.gmail.com",
+        "dueDate": "2026-05-26",
+        "custom": [],
+        "label": "Task Node"
+      }
+    },
+    {
+      "id": "node_4",
+      "type": "approval",
+      "data": {
+        "title": "Manager Approval",
+        "approverRole": "Manager",
+        "threshold": 1,
+        "summaryFlag": false,
+        "label": "Approval Node"
+      }
+    },
+    {
+      "id": "node_5",
+      "type": "auto",
+      "data": {
+        "title": "Send Welcome Email",
+        "actionId": "send_email",
+        "params": {
+          "to": " employee@company.com",
+          "subject": "Welcome to the team!"
+        },
+        "label": "Automated Step"
+      }
+    },
+    {
+      "id": "node_6",
+      "type": "end",
+      "data": {
+        "message": "Onboarding workflow complete.",
+        "label": "End Node"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "node_1",
+      "sourceHandle": null,
+      "target": "node_2",
+      "targetHandle": null,
+      "animated": true,
+      "id": "reactflow__edge-node_1-node_2"
+    },
+    {
+      "source": "node_2",
+      "sourceHandle": null,
+      "target": "node_4",
+      "targetHandle": null,
+      "animated": true,
+      "id": "reactflow__edge-node_2-node_4"
+    },
+    {
+      "source": "node_4",
+      "sourceHandle": null,
+      "target": "node_5",
+      "targetHandle": null,
+      "animated": true,
+      "id": "reactflow__edge-node_4-node_5"
+    },
+    {
+      "source": "node_5",
+      "sourceHandle": null,
+      "target": "node_6",
+      "targetHandle": null,
+      "animated": true,
+      "id": "reactflow__edge-node_5-node_6"
+    }
+  ]
+}
